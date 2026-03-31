@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Local Claude Code config (not for repo)
+.claude
+
+# macOS
+.DS_Store
+
+# Editor
+.vscode/
+.idea/

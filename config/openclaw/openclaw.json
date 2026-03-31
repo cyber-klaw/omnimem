@@ -1,0 +1,10 @@
+{
+  "mcp": {
+    "servers": {
+      "qmd": {
+        "command": "__QMD_BIN__",
+        "args": ["mcp"]
+      }
+    }
+  }
+}
